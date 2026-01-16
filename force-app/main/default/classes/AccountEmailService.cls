@@ -1,17 +1,3 @@
-/**
- * AccountEmailService
- * 
- * Provides utility to compose a string with Account Name and Email-like value.
- *
- * Design:
- * - with sharing to respect org sharing
- * - SOQL WITH USER_MODE to enforce user context per security guidance
- * - Return Early pattern and input validation
- * - Uses standard Account.Website as the "Email" value as requested
- *
- * Example output:
- *   Name: Acme Corp Email: https://acme.example.com
- */
 public with sharing class AccountEmailService {
     /**
      * Returns a string in the format:
