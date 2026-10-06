@@ -15,10 +15,8 @@ global class AccountColdRatingBatch implements Database.Batchable<SObject> {
         // Filter in-memory because Description may not be filterable in SOQL WHERE
         List<Account> toUpdate = new List<Account>();
         for (Account acc : scope) {
-            if (acc.Description == null || acc.Description != 'Leave it for now') {
                 acc.Description = 'Leave it for now...Chill';
                 toUpdate.add(acc);
-            }
         }
         if (!toUpdate.isEmpty()) {
             update toUpdate;

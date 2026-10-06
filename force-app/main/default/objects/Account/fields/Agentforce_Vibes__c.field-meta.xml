@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agentforce_Vibes__c</fullName>
+    <label>Agentforce Vibes</label>
+    <description>Indicates whether Agentforce Vibes is enabled for this Account. Used to track AI-assisted engagement signals.</description>
+    <inlineHelpText>Check this box to enable Agentforce Vibes tracking for this Account. Leave unchecked if not applicable.</inlineHelpText>
+    <type>Checkbox</type>
+    <defaultValue>false</defaultValue>
+</CustomField>
